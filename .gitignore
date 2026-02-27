@@ -1,0 +1,9 @@
+# Documentacion del proyecto
+"💼Proyecto Módulo _ABP.pdf"
+
+# Archivos de sistema y editores
+.vscode/
+.DS_Store
+Thumbs.db
+node_modules/
+.env

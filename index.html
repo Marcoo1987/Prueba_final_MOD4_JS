@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow - Gestión de Tareas Moderna</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <main class="app-container">
+        <header>
+            <h1>TaskFlow</h1>
+            <p>Organiza tu día con elegancia.</p>
+        </header>
+
+        <section class="add-task-section">
+            <form id="task-form">
+                <input type="text" id="task-input" placeholder="¿Qué necesitas hacer hoy?" required autocomplete="off">
+                <button type="submit" id="add-btn">
+                    <span class="btn-text">Agregar</span>
+                    <span class="btn-icon">+</span>
+                </button>
+            </form>
+        </section>
+
+        <section class="stats-section">
+            <div class="stat-card">
+                <span class="stat-value" id="pending-count">0</span>
+                <span class="stat-label">Pendientes</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-value" id="completed-count">0</span>
+                <span class="stat-label">Completadas</span>
+            </div>
+        </section>
+
+        <section class="task-list-section">
+            <div id="task-list" class="task-list">
+                <!-- Tareas se insertarán aquí dinámicamente -->
+            </div>
+        </section>
+
+        <div id="notification-area" class="notification-area"></div>
+    </main>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>
